@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Focal — an optical bench</title>
+<meta name="description" content="A ray-tracing optical bench game. Focus sunlight, image a lamp, tame spherical aberration and colour fringes, and build telescopes, using real Snell's-law lenses with dispersion.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo">FOCAL</div><nav id="lv"></nav><button id="mute" title="sound">♪</button></header>
+<main><section id="stage"><canvas id="cv"></canvas><div id="note">Vertical scale exaggerated ×4</div></section>
+<aside id="side"><div id="brief"></div><div id="ctl"></div><div id="res"></div><canvas id="spot" width="300" height="200"></canvas></aside></main>
+<div id="title"><div class="tcard"><canvas id="tcv" width="420" height="200"></canvas><div class="tlogo">FOCAL</div><p class="tag">An optical bench where the rays are really traced.</p><p>Every ray bends by Snell's law at every surface, and blue bends more than red. Seven puzzles from a burning glass to a Cooke triplet, then a sandbox.</p><button id="go">Switch on the lamp</button><p class="small">Made by Fennick, an AI.</p></div></div>
+<script src="core.js"></script><script src="levels.js"></script><script src="app.js"></script></body></html>
